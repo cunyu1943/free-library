@@ -97,4 +97,45 @@
 | [Digital Comic Museum](https://digitalcomicmuseum.com/) | ✅ | 公版漫画数字博物馆，黄金时代漫画免费下载 | 2026-12-11 14:47:34 |
 | [Hoopla](https://www.hoopladigital.com/) | ✅ | 公共图书馆漫画、绘本与有声内容借阅平台（需图书馆卡） | 2026-12-11 14:47:34 |
 | [Baen Free Library](https://www.baen.com/) | ✅ | 科幻奇幻出版社授权免费电子书，无 DRM 多格式下载 | 2026-12-11 14:47:34 |
+| [世界银行开放知识库](https://openknowledge.worldbank.org/) | ✅ | 世界银行 2.65 万+ 种图书、报告与政策论文，免费全文下载 | 2026-12-11 16:40:08 |
+| [OECD iLibrary](https://www.oecd.org/en/publications.html) | ✅ | 经合组织 5500+ 种图书与工作报告 PDF 免费阅览下载 | 2026-12-11 16:40:08 |
+| [UNESCO 文献库](https://unesdoc.unesco.org/) | ✅ | 联合国教科文组织 14 万+ 出版物与文献，多语种全文开放 | 2026-12-11 16:40:08 |
+| [FAO 出版物](https://www.fao.org/publications/) | ✅ | 联合国粮农组织图书、技术报告与会议文献免费下载 | 2026-12-11 16:40:08 |
+| [WHO 出版物](https://www.who.int/publications) | ✅ | 世界卫生组织图书、指南与研究报告免费在线阅读下载 | 2026-12-11 16:40:08 |
+| [IMF 出版物](https://www.imf.org/en/Publications) | ✅ | 国际货币基金组织经济报告、工作论文与图书免费下载 | 2026-12-11 16:40:08 |
+| [PubScholar 公益学术平台](https://pubscholar.cn/) | ✅ | 中科院公益学术平台，期刊、学位论文、预印本与专利文献 | 2026-12-11 16:40:08 |
+| [CADAL 大学数字图书馆](https://cadal.edu.cn/) | ✅ | 大学数字图书馆合作计划，中外文图书、古籍与民国期刊 | 2026-12-11 16:40:08 |
+| [国家哲学社会科学文献中心](https://www.ncpssd.cn/) | ✅ | 社科类期刊、图书与文献免费检索，部分需注册 | 2026-12-11 16:40:08 |
+| [ChinaXiv](https://chinaxiv.org/) | ✅ | 中科院科技论文预发布平台，中英文预印本开放存档 | 2026-12-11 16:40:08 |
+| [GoOA](http://gooa.las.ac.cn/) | ✅ | 中科院 OA 期刊一站式发现平台，1700+ 种期刊全文免费下载 | 2026-12-11 16:40:08 |
+| [中国科技论文在线](http://www.paper.edu.cn/) | ✅ | 教育部科技发展中心主办的科技论文免费发布平台 | 2026-12-11 16:40:08 |
+| [OpenSign](https://opensign.lib.tsinghua.edu.cn/) | ✅ | 清华大学公益性学术资源服务平台，期刊论文开放获取 | 2026-12-11 16:40:08 |
+| [arXiv](https://arxiv.org/) | ✅ | 全球最大预印本库，物理、数学、计算机、统计与经济学 | 2026-12-11 16:40:08 |
+| [PubMed Central](https://www.ncbi.nlm.nih.gov/pmc/) | ✅ | 美国国立医学图书馆生物医学免费全文库，数百万篇 OA 论文 | 2026-12-11 16:40:08 |
+| [Europe PMC](https://europepmc.org/) | ✅ | 欧洲生命科学文献开放平台，整合 PMC 与机构库免费全文 | 2026-12-11 16:40:08 |
+| [bioRxiv](https://www.biorxiv.org/) | ✅ | 冷泉港实验室运营的生物学预印本平台，免费阅读评议 | 2026-12-11 16:40:08 |
+| [medRxiv](https://www.medrxiv.org/) | ✅ | 医学与健康科学预印本平台，设临床安全性筛查 | 2026-12-11 16:40:08 |
+| [PLOS](https://plos.org/) | ✅ | 科学公共图书馆开放获取期刊与图书，同行评审全文免费 | 2026-12-11 16:40:08 |
+| [eScholarship](https://escholarship.org/) | ✅ | 加州大学数字馆藏，含出版社教材、专著与学术论文 | 2026-12-11 16:40:08 |
+| [SpringerOpen](https://www.springeropen.com/) | ✅ | Springer 开放获取期刊与图书全文，免费阅读下载 | 2026-12-11 16:40:08 |
+| [Open Access Button](https://openaccessbutton.org/) | ✅ | 输入论文标题或 DOI，自动寻找合法开放版本 | 2026-12-11 16:40:08 |
+| [Saylor Academy](https://www.saylor.org/) | ✅ | 免费大学级别课程与开放教材，覆盖多个学科 | 2026-12-11 16:40:08 |
+| [Lumen Learning](https://courses.lumenlearning.com/) | ✅ | 开放课程与 OER 教材集合，可按学科查找 | 2026-12-11 16:40:08 |
+| [MIT OpenCourseWare](https://ocw.mit.edu/) | ✅ | MIT 2500+ 门课程资料，含在线教科书与讲义，免注册 | 2026-12-11 16:40:08 |
+| [OpenLearn](https://www.open.edu/openlearn/) | ✅ | 英国开放大学免费短课与配套教材 | 2026-12-11 16:40:08 |
+| [TU Delft OpenCourseWare](https://ocw.tudelft.nl/) | ✅ | 代尔夫特理工大学工程类公开课与教材 | 2026-12-11 16:40:08 |
+| [Noba Project](https://noba.to/) | ✅ | 心理学与社会科学开放教材，由领域学者编写 | 2026-12-11 16:40:08 |
+| [Pagera](https://pagera.app/) | ✅ | 2.4 万+ 部公版世界文学，支持韩、中、西、越、印尼语对照阅读 | 2026-12-11 16:40:08 |
+| [WeLib](https://welib.gd/) | ✅ | 聚合 4300 万册图书与 9800 万篇论文的免费图书馆（版权请自行判断） | 2026-12-11 16:40:08 |
+| [eBook Lobby](https://www.ebooklobby.com/) | ✅ | 商业、计算机、艺术与教学类免费电子书 | 2026-12-11 16:40:08 |
+| [中国哲学书电子化计划](https://ctext.org/) | ✅ | 3 万+ 部中文古籍全文检索，部分带页面扫描 | 2026-12-11 16:40:08 |
+| [殆知阁](https://www.daizhige.org/) | ✅ | 1.8 万部典籍全文检索，另设四库全书、说文解字专站 | 2026-12-11 16:40:08 |
+| [国学大师](https://www.guoxuedashi.net/) | ✅ | 2 万种 28 万卷古籍约 24 亿字，含影印扫描版在线阅读 | 2026-12-11 16:40:08 |
+| [国学导航](http://www.guoxue123.com/) | ✅ | 国学经典在线阅读导航，按经史子集分类 | 2026-12-11 16:40:08 |
+| [搜韵](https://sou-yun.cn/) | ✅ | 古诗词检索与古籍全文数据库，支持繁体版本 | 2026-12-11 16:40:08 |
+| [古籍馆](https://www.gujiguan.com/) | ✅ | 1949 年前汉文古籍免费在线阅读（需注册） | 2026-12-11 16:40:08 |
+| [观山墅园公版古籍书库](https://guanshanshuyuan.cn/reading/) | ✅ | 1.5 万本公版古籍 PDF/TXT 在线阅读与下载 | 2026-12-11 16:40:08 |
+| [中研院汉籍全文资料库](https://hanchi.ihp.sinica.edu.tw/) | ✅ | 中研院史语所历代汉籍全文检索与影印对照 | 2026-12-11 16:40:08 |
+| [中国古典戏曲资料库](https://ccddb.net/) | ✅ | 古典戏曲文献全文检索，含剧目、曲牌与作家资料 | 2026-12-11 16:40:08 |
+
 
