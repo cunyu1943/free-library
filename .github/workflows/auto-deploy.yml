@@ -8,9 +8,9 @@ on:
   push:
     branches: [main]
 
-  # 每小时整点运行：先检测链接更新 guide.md，再构建部署，保证 Pages 内容与检测结果一致
+  # 每日北京时间 00:00 运行（对应 UTC 前一日 16:00）：先检测链接更新 guide.md，再构建部署，保证 Pages 内容与检测结果一致
   schedule:
-    - cron: "0 * * * *"
+    - cron: "0 16 * * *"
 
   # 允许你从 Actions 选项卡手动运行此工作流程
   workflow_dispatch:
